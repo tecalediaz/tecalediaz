@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Alejandro Barrera · Desarrollador de software · Líder técnico" width="100%"/>
+<img src="assets/banner.svg" alt="Ale Barrera · Desarrollador de software · Líder técnico" width="100%"/>
 
 <br/>
 
@@ -94,14 +94,6 @@ Generador de códigos QR con logo que verifica que se lean antes de descargarlos
 ## 🧭 Cómo trabajo
 
 > **30% definir el problema, 70% buscar la solución.** Reparto responsabilidades en el equipo, acompaño a quien tiene menos experiencia y planifico pensando en el objetivo y en que el equipo crezca.
-
-## 🐍 Mi actividad
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tecalediaz/tecalediaz/output/snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tecalediaz/tecalediaz/output/snake.svg"/>
-  <img alt="Animación de mis contribuciones" src="https://raw.githubusercontent.com/tecalediaz/tecalediaz/output/snake.svg"/>
-</picture>
 
 <div align="center">
 
