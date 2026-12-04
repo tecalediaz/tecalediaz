@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" aria-hidden="true">
+  <defs>
+    <linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="#0066CC"/><stop offset="1" stop-color="#003d7a"/></linearGradient>
+    <style>.a{animation:m 8s ease-in-out infinite}.b{animation:m 11s ease-in-out infinite reverse}@keyframes m{0%,100%{transform:translateX(0)}50%{transform:translateX(-60px)}}</style>
+  </defs>
+  <path class="b" d="M-100 60 C150 20 350 100 600 60 S1050 20 1300 60 V120 H-100Z" fill="#0066CC" opacity="0.35"/>
+  <path class="a" d="M-100 75 C200 40 400 115 650 75 S1100 40 1300 80 V120 H-100Z" fill="url(#w)"/>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Alejandro Barrera, desarrollador de software y líder técnico">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A0D14"/>
+      <stop offset="1" stop-color="#0d1526"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0066CC" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#0066CC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F0F3FA"/>
+      <stop offset="1" stop-color="#7fb6f0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#F0F3FA" stroke-opacity="0.05"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="320" rx="24"/></clipPath>
+    <style>
+      .t{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+      .fade{opacity:0;animation:in .9s ease-out forwards}
+      .d1{animation-delay:.2s}.d2{animation-delay:.55s}.d3{animation-delay:.9s}.d4{animation-delay:1.2s}
+      @keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+      .orb{animation:float 9s ease-in-out infinite}
+      .orb2{animation:float 12s ease-in-out infinite reverse}
+      @keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(-40px,20px)}}
+      .cursor{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .code{font-family:'JetBrains Mono',Consolas,Menlo,monospace}
+      .line{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 2.4s ease-out .4s forwards}
+      @keyframes draw{to{stroke-dashoffset:0}}
+    </style>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <circle class="orb" cx="980" cy="90" r="260" fill="url(#glow)"/>
+    <circle class="orb2" cx="140" cy="330" r="200" fill="url(#glow)" opacity="0.6"/>
+
+    <!-- Ventana de código -->
+    <g transform="translate(760 62)"><g class="fade d3">
+      <rect width="370" height="196" rx="14" fill="#0A0D14" fill-opacity="0.85" stroke="#0066CC" stroke-opacity="0.6"/>
+      <circle cx="22" cy="20" r="5" fill="#ff5f57"/><circle cx="40" cy="20" r="5" fill="#febc2e"/><circle cx="58" cy="20" r="5" fill="#28c840"/>
+      <g class="code" font-size="15" xml:space="preserve">
+        <text x="22" y="62"><tspan fill="#7fb6f0">const</tspan><tspan fill="#F0F3FA"> alejandro </tspan><tspan fill="#7fb6f0">= {</tspan></text>
+        <text x="44" y="88"><tspan fill="#9aa4b8">rol: </tspan><tspan fill="#a5d6a7">"Dev + Líder técnico"</tspan></text>
+        <text x="44" y="112"><tspan fill="#9aa4b8">stack: </tspan><tspan fill="#a5d6a7">["React", "Next", "Node"]</tspan></text>
+        <text x="44" y="136"><tspan fill="#9aa4b8">ia: </tspan><tspan fill="#ffcc80">true</tspan><tspan fill="#9aa4b8">,</tspan></text>
+        <text x="44" y="160"><tspan fill="#9aa4b8">remoto: </tspan><tspan fill="#ffcc80">true</tspan></text>
+        <text x="22" y="184" fill="#7fb6f0">}</text><rect class="cursor" x="36" y="170" width="9" height="17" fill="#0066CC"/>
+      </g>
+    </g></g>
+
+    <g class="t">
+      <text x="70" y="96" font-size="20" fill="#7fb6f0" letter-spacing="4" class="fade d1">HOLA, SOY</text>
+      <text x="68" y="160" font-size="60" font-weight="800" fill="url(#title)" class="fade d2">Alejandro Barrera</text>
+      <path class="line" d="M70 184 H490" stroke="#0066CC" stroke-width="4" stroke-linecap="round"/>
+      <text x="70" y="226" font-size="26" fill="#F0F3FA" fill-opacity="0.9" class="fade d3">Desarrollador de software · Líder técnico</text>
+      <text x="70" y="264" font-size="18" fill="#9aa4b8" class="fade d4">Web · Escritorio · Sistemas · IA aplicada</text>
+    </g>
+  </g>
+</svg>
