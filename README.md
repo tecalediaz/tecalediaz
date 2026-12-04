@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Ale Barrera · Desarrollador de software · Líder técnico" width="100%"/>
+<img src="assets/banner.svg" alt="Ale · Desarrollador de software · Líder técnico" width="100%"/>
 
 <br/>
 
