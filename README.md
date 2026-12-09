@@ -21,15 +21,15 @@ Desarrollo productos web, de escritorio y con **IA aplicada**. Hace más de 3 a�
 <tr>
 <td width="33%" align="center" valign="top">
 <h3>🧑‍🤝‍🧑 +15</h3>
-<sub>personas en el equipo que lidero como <b>Coordinador de Redes y Sistemas</b> del Ministerio de Desarrollo Social</sub>
+<sub>personas en el equipo que lidero como <b>Coordinador de sistemas</b> del Ministerio de Desarrollo Social</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <h3>🚀 +15</h3>
 <sub>proyectos freelance desde 2023: webs, apps de escritorio, sistemas de gestión y bases de datos</sub>
 </td>
 <td width="33%" align="center" valign="top">
-<h3>⚡ +50</h3>
-<sub>personas usan <b>AlMinisterio</b>, la plataforma interna que desarrollé para gestionar el sitio oficial</sub>
+<h3>⚡ 15</h3>
+<sub>usuarios en producción en <b>AlMinisterio</b>, la plataforma interna que desarrollé, preparada para más de 100</sub>
 </td>
 </tr>
 </table>
@@ -55,8 +55,8 @@ Sistema de gestión para comercios que venden en cuotas. App de escritorio y web
 <td width="50%" valign="top">
 <a href="https://empresta.com.ar"><img src="https://tecalediaz.com/clientes/empresta-cliente.png" alt="Empresta" width="100%"/></a>
 <h3><a href="https://empresta.com.ar">Empresta</a></h3>
-Producto full-stack para gestionar créditos, cuotas, cobranzas y mora.<br/>
-<sub><code>Next.js</code> <code>Supabase</code> <code>Zustand</code> <code>Recharts</code></sub>
+Producto full-stack para gestionar créditos, cuotas, cobranzas y mora. <a href="https://emprestacred.vercel.app/demo">Probá la demo</a>.<br/>
+<sub><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Recharts</code></sub>
 </td>
 </tr>
 <tr>
