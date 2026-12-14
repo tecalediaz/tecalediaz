@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Ale · Desarrollador de software · Líder técnico" width="100%"/>
+<img src="assets/banner.svg" alt="Alejandro Díaz · Desarrollador Full Stack" width="100%"/>
 
 <br/>
 
@@ -15,31 +15,31 @@
 
 ## 👨‍💻 Sobre mí
 
-Desarrollo productos web, de escritorio y con **IA aplicada**. Hace más de 3 años que creo soluciones con React, Next.js y Node, y hoy combino eso con liderar equipos.
+Soy **Alejandro Díaz**, desarrollador Full Stack semi senior. Hace más de 3 años que creo aplicaciones web, móviles y de escritorio con TypeScript, React, Next.js, Node.js y PostgreSQL, y sumo **IA aplicada** (LLMs, agentes, RAG, servidores MCP) donde ahorra trabajo real. Lidero equipos desde 2021.
 
 <table>
 <tr>
 <td width="33%" align="center" valign="top">
 <h3>🧑‍🤝‍🧑 +15</h3>
-<sub>personas en el equipo que lidero como <b>Coordinador de Redes y Sistemas</b> del Ministerio de Desarrollo Social</sub>
+<sub>personas en el equipo que lidero como <b>Desarrollador Full Stack y Coordinador de Sistemas</b> del Ministerio de Desarrollo Social</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <h3>🚀 +15</h3>
-<sub>proyectos freelance desde 2023: webs, apps de escritorio, sistemas de gestión y bases de datos</sub>
+<sub>proyectos entregados con <b>TecAlediaz</b>, mi agencia (desde feb. 2024): webs, apps móviles y de escritorio, sistemas de gestión y bases de datos</sub>
 </td>
 <td width="33%" align="center" valign="top">
 <h3>⚡ +50</h3>
-<sub>personas usan <b>AlMinisterio</b>, la plataforma interna que desarrollé para gestionar el sitio oficial</sub>
+<sub>usuarios en producción de <b>AlMinisterio</b>, mi sistema de gestión interna (<a href="https://github.com/tecalediaz/alministerio-demo">demo</a>)</sub>
 </td>
 </tr>
 </table>
 
-🎓 Técnico Universitario en Programación · 💼 Mi trabajo independiente hoy se llama [TecAlediaz](https://tecalediaz.com)
+🎓 Técnico Universitario en Programación (UTN) · 💼 Fundador y desarrollador de [TecAlediaz](https://tecalediaz.com)
 
 ## 🧰 Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,electron,tailwind,postgres,supabase,prisma,python,vercel,netlify,git,figma&perline=8&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Node.js, Electron, Tailwind, PostgreSQL, Supabase, Prisma, Python, Vercel, Netlify, Git, Figma"/>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,electron,tailwind,postgres,supabase,prisma,python,docker,githubactions,vercel,netlify,git,figma&perline=9&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Node.js, Electron, Tailwind, PostgreSQL, Supabase, Prisma, Python, Docker, GitHub Actions, Vercel, Netlify, Git, Figma"/>
 </p>
 
 ## 🚀 Proyectos destacados
@@ -55,7 +55,7 @@ Sistema de gestión para comercios que venden en cuotas. App de escritorio y web
 <td width="50%" valign="top">
 <a href="https://empresta.com.ar"><img src="https://tecalediaz.com/clientes/empresta-cliente.png" alt="Empresta" width="100%"/></a>
 <h3><a href="https://empresta.com.ar">Empresta</a></h3>
-Producto full-stack para gestionar créditos, cuotas, cobranzas y mora.<br/>
+SaaS para prestamistas en producción: créditos, cuotas, cobranzas y mora. Más de 20 licencias entregadas.<br/>
 <sub><code>Next.js</code> <code>Supabase</code> <code>Zustand</code> <code>Recharts</code></sub>
 </td>
 </tr>
@@ -94,6 +94,8 @@ Generador de códigos QR con logo que verifica que se lean antes de descargarlos
 ## 🧭 Cómo trabajo
 
 > **30% definir el problema, 70% buscar la solución.** Reparto responsabilidades en el equipo, acompaño a quien tiene menos experiencia y planifico pensando en el objetivo y en que el equipo crezca.
+
+Trabajo con metodología **Agile**, **code review**, **tests unitarios y de integración** (Vitest, Playwright) y **CI/CD** con GitHub Actions.
 
 <div align="center">
 
