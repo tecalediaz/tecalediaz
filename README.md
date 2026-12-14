@@ -6,7 +6,7 @@
 
 <a href="https://tecalediaz.com/portfolio"><img src="https://img.shields.io/badge/Portfolio-0066CC?style=for-the-badge&logo=googlechrome&logoColor=F0F3FA" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/tecalediaz"><img src="https://img.shields.io/badge/LinkedIn-0A0D14?style=for-the-badge&logo=linkedin&logoColor=F0F3FA" alt="LinkedIn"/></a>
-<a href="mailto:tecalediaz@gmail.com"><img src="https://img.shields.io/badge/Escribime-0066CC?style=for-the-badge&logo=gmail&logoColor=F0F3FA" alt="Email"/></a>
+<a href="mailto:esequielalebar@gmail.com"><img src="https://img.shields.io/badge/Escribime-0066CC?style=for-the-badge&logo=gmail&logoColor=F0F3FA" alt="Email"/></a>
 <img src="https://img.shields.io/badge/Santiago%2C%20Chile-remoto%20o%20presencial-28c840?style=for-the-badge&labelColor=0A0D14" alt="Santiago, Chile: remoto o presencial"/>
 
 </div>
@@ -101,7 +101,7 @@ Trabajo con metodología **Agile**, **code review**, **tests unitarios y de inte
 
 <br/>
 
-**¿Tenés una oportunidad o un proyecto?** Escribime a [tecalediaz@gmail.com](mailto:tecalediaz@gmail.com) o mirá mi [portfolio](https://tecalediaz.com/portfolio).
+**¿Tenés una oportunidad o un proyecto?** Escribime a [esequielalebar@gmail.com](mailto:esequielalebar@gmail.com) o mirá mi [portfolio](https://tecalediaz.com/portfolio).
 
 <img src="assets/footer.svg" alt="" width="100%"/>
 
