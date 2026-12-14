@@ -7,7 +7,7 @@
 <a href="https://tecalediaz.com/portfolio"><img src="https://img.shields.io/badge/Portfolio-0066CC?style=for-the-badge&logo=googlechrome&logoColor=F0F3FA" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/tecalediaz"><img src="https://img.shields.io/badge/LinkedIn-0A0D14?style=for-the-badge&logo=linkedin&logoColor=F0F3FA" alt="LinkedIn"/></a>
 <a href="mailto:tecalediaz@gmail.com"><img src="https://img.shields.io/badge/Escribime-0066CC?style=for-the-badge&logo=gmail&logoColor=F0F3FA" alt="Email"/></a>
-<img src="https://img.shields.io/badge/Disponible-remoto%20·%20full%20time-28c840?style=for-the-badge&labelColor=0A0D14" alt="Disponible remoto, full time"/>
+<img src="https://img.shields.io/badge/Santiago%2C%20Chile-remoto%20o%20presencial-28c840?style=for-the-badge&labelColor=0A0D14" alt="Santiago, Chile: remoto o presencial"/>
 
 </div>
 
@@ -47,10 +47,10 @@ Soy **Alejandro Díaz**, desarrollador Full Stack semi senior. Hace más de 3 a�
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://linea-silk.vercel.app/"><img src="https://tecalediaz.com/clientes/linea/dashboard.png" alt="Linea" width="100%"/></a>
-<h3><a href="https://linea-silk.vercel.app/">Linea</a></h3>
-Sistema de gestión para comercios que venden en cuotas. App de escritorio y web con el mismo código.<br/>
-<sub><code>Electron</code> <code>React</code> <code>Drizzle</code> <code>PostgreSQL</code></sub>
+<a href="https://alministerio-demo.vercel.app/"><img src="https://github.com/tecalediaz/alministerio-demo/raw/main/docs/demo/capturas/02-inicio.png" alt="AlMinisterio" width="100%"/></a>
+<h3><a href="https://alministerio-demo.vercel.app/">AlMinisterio</a></h3>
+Mi sistema de gestión interna: agenda, contenidos y trámites. En producción en un Ministerio provincial con más de 50 usuarios. <a href="https://github.com/tecalediaz/alministerio-demo">Demo y código</a> con datos ficticios.<br/>
+<sub><code>Next.js</code> <code>Drizzle</code> <code>PostgreSQL</code> <code>JWT</code></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://empresta.com.ar"><img src="https://tecalediaz.com/clientes/empresta-cliente.png" alt="Empresta" width="100%"/></a>
