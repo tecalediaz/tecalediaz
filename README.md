@@ -1,108 +1,70 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Alejandro Díaz (Esequiel Alejandro Barrera). Software, soluciones con IA y equipos." width="100%">
+</picture>
 
-<img src="assets/banner.svg" alt="Alejandro Díaz · Desarrollador Full Stack" width="100%"/>
+<br>
 
-<br/>
+Desarrollo software web, móvil y de escritorio, diseño soluciones con IA y lidero equipos desde 2021.
 
-<a href="https://tecalediaz.com/portfolio"><img src="https://img.shields.io/badge/Portfolio-0066CC?style=for-the-badge&logo=googlechrome&logoColor=F0F3FA" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/tecalediaz"><img src="https://img.shields.io/badge/LinkedIn-0A0D14?style=for-the-badge&logo=linkedin&logoColor=F0F3FA" alt="LinkedIn"/></a>
-<a href="mailto:esequielalebar@gmail.com"><img src="https://img.shields.io/badge/Escribime-0066CC?style=for-the-badge&logo=gmail&logoColor=F0F3FA" alt="Email"/></a>
-<img src="https://img.shields.io/badge/Santiago%2C%20Chile-remoto%20o%20presencial-28c840?style=for-the-badge&labelColor=0A0D14" alt="Santiago, Chile: remoto o presencial"/>
+- Coordino un equipo de más de 15 personas de comunicación, gestión y sistemas, y llevo adelante la reestructuración digital de un ministerio provincial.
+- Con [TecAlediaz](https://tecalediaz.com) desarrollé más de 15 proyectos para comercios y servicios profesionales desde 2023.
+- Mi sistema de gestión interna lo usan más de 50 personas todos los días.
 
-</div>
+Estoy disponible para proyectos y propuestas de trabajo.
 
-<br/>
+<br>
 
-## 👨‍💻 Sobre mí
+### En producción
 
-Soy **Alejandro Díaz**, desarrollador Full Stack semi senior. Hace más de 3 años que creo aplicaciones web, móviles y de escritorio con TypeScript, React, Next.js, Node.js y PostgreSQL, y sumo **IA aplicada** (LLMs, agentes, RAG, servidores MCP) donde ahorra trabajo real. Lidero equipos desde 2021.
+**[AlMinisterio](https://alministerio-demo.vercel.app/)**  
+Reúne en un solo lugar la agenda, los contenidos y los trámites que antes estaban dispersos en Drive, Sheets y Calendar. Se conecta con la web oficial, con formularios propios y avisos por WhatsApp y correo. [Demo y código](https://github.com/tecalediaz/alministerio-demo) con datos ficticios.  
+<sub>Next.js, Drizzle, PostgreSQL</sub>
 
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-<h3>🧑‍🤝‍🧑 +15</h3>
-<sub>personas en el equipo que lidero como <b>Desarrollador Full Stack y Coordinador de Sistemas</b> del Ministerio de Desarrollo Social</sub>
-</td>
-<td width="33%" align="center" valign="top">
-<h3>🚀 +15</h3>
-<sub>proyectos entregados con <b>TecAlediaz</b>, mi agencia (desde feb. 2024): webs, apps móviles y de escritorio, sistemas de gestión y bases de datos</sub>
-</td>
-<td width="33%" align="center" valign="top">
-<h3>⚡ +50</h3>
-<sub>usuarios en producción de <b>AlMinisterio</b>, mi sistema de gestión interna (<a href="https://github.com/tecalediaz/alministerio-demo">demo</a>)</sub>
-</td>
-</tr>
-</table>
+**[Empresta](https://empresta.com.ar)**  
+SaaS para prestamistas: créditos, cuotas, cobranzas y mora. Más de 20 licencias entregadas.  
+<sub>Next.js, Supabase, Recharts</sub>
 
-🎓 Técnico Universitario en Programación (UTN) · 💼 Fundador y desarrollador de [TecAlediaz](https://tecalediaz.com)
+**[Hougar](https://hougar.vercel.app/)**  
+Catálogo de alquileres con recorrido 360 y ficha de cada propiedad.  
+<sub>React, Vite, TypeScript</sub>
 
-## 🧰 Stack
+<br>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,electron,tailwind,postgres,supabase,prisma,python,docker,githubactions,vercel,netlify,git,figma&perline=9&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Node.js, Electron, Tailwind, PostgreSQL, Supabase, Prisma, Python, Docker, GitHub Actions, Vercel, Netlify, Git, Figma"/>
-</p>
+### IA aplicada
 
-## 🚀 Proyectos destacados
+Uso IA donde ahorra trabajo de verdad: carga de datos por chat, resúmenes, lectura de imágenes y autocompletado de formularios, con APIs de distintos proveedores, modelos abiertos y servidores MCP.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://alministerio-demo.vercel.app/"><img src="https://github.com/tecalediaz/alministerio-demo/raw/main/docs/demo/capturas/02-inicio.png" alt="AlMinisterio" width="100%"/></a>
-<h3><a href="https://alministerio-demo.vercel.app/">AlMinisterio</a></h3>
-Mi sistema de gestión interna: agenda, contenidos y trámites. En producción en un Ministerio provincial con más de 50 usuarios. <a href="https://github.com/tecalediaz/alministerio-demo">Demo y código</a> con datos ficticios.<br/>
-<sub><code>Next.js</code> <code>Drizzle</code> <code>PostgreSQL</code> <code>JWT</code></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://empresta.com.ar"><img src="https://tecalediaz.com/clientes/empresta-cliente.png" alt="Empresta" width="100%"/></a>
-<h3><a href="https://empresta.com.ar">Empresta</a></h3>
-SaaS para prestamistas en producción: créditos, cuotas, cobranzas y mora. Más de 20 licencias entregadas.<br/>
-<sub><code>Next.js</code> <code>Supabase</code> <code>Zustand</code> <code>Recharts</code></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://hougar.vercel.app/"><img src="https://tecalediaz.com/clientes/hougar-cliente.png" alt="Hougar" width="100%"/></a>
-<h3><a href="https://hougar.vercel.app/">Hougar</a></h3>
-Catálogo de alquileres con tour 360 y fichas de cada propiedad.<br/>
-<sub><code>React</code> <code>Vite</code> <code>TypeScript</code></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/tecalediaz/ultramail"><img src="https://tecalediaz.com/clientes/ultramail-cliente.png" alt="Ultramail" width="100%"/></a>
-<h3><a href="https://github.com/tecalediaz/ultramail">Ultramail</a></h3>
-Microservicio de correo: plantillas, envío por API, métricas y servidor MCP.<br/>
-<sub><code>Next.js</code> <code>Prisma</code> <code>MCP</code></sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/tecalediaz/AlPic"><img src="https://tecalediaz.com/portfolio/alpic-cover.png" alt="AlPic" width="100%"/></a>
-<h3><a href="https://github.com/tecalediaz/AlPic">AlPic</a></h3>
-Editor visual de plantillas para redes: diseñás una vez y la aplicás a muchas fotos.<br/>
-<sub><code>Next.js</code> <code>Fabric.js</code> <code>Tailwind</code></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/tecalediaz/AlQR"><img src="https://tecalediaz.com/portfolio/alqr-cover.png" alt="AlQR" width="100%"/></a>
-<h3><a href="https://github.com/tecalediaz/AlQR">AlQR</a></h3>
-Generador de códigos QR con logo que verifica que se lean antes de descargarlos.<br/>
-<sub><code>React</code> <code>Vite</code> <code>Vitest</code></sub>
-</td>
-</tr>
-</table>
+<br>
 
-<p align="center">👉 Más proyectos, capturas y videos en mi <b><a href="https://tecalediaz.com/portfolio">portfolio</a></b></p>
+### Lo último que publiqué
 
-## 🧭 Cómo trabajo
+**[AlOndisplay](https://github.com/tecalediaz/AlOndisplay)**  
+Mantiene la Mac despierta el tiempo que elijas, también con la tapa cerrada.  
+<sub>Swift, AppKit, SwiftUI</sub>
 
-> **30% definir el problema, 70% buscar la solución.** Reparto responsabilidades en el equipo, acompaño a quien tiene menos experiencia y planifico pensando en el objetivo y en que el equipo crezca.
+**[AlSound](https://github.com/tecalediaz/AlSound)**  
+Volumen y salida de audio para cada app de la Mac, desde la barra de menús. Basada en [SoundRouter](https://github.com/dws741119/SoundRouter) de Daniel Tien.  
+<sub>Swift, Core Audio</sub>
 
-Trabajo con metodología **Agile**, **code review**, **tests unitarios y de integración** (Vitest, Playwright) y **CI/CD** con GitHub Actions.
+El resto del código abierto está fijado más abajo, y los casos completos, en el [portfolio](https://tecalediaz.com/portfolio).
 
-<div align="center">
+<br>
 
-<br/>
+### Con qué trabajo
 
-**¿Tenés una oportunidad o un proyecto?** Escribime a [esequielalebar@gmail.com](mailto:esequielalebar@gmail.com) o mirá mi [portfolio](https://tecalediaz.com/portfolio).
+TypeScript, React, Next.js y Node.js para la web. React Native, Tauri, Electron y Swift para móviles y escritorio. PostgreSQL, Supabase y Neon para los datos. Playwright, Zod y pruebas automatizadas para la calidad.
 
-<img src="assets/footer.svg" alt="" width="100%"/>
+Tecnicatura Universitaria en Programación en la UTN, carrera finalizada.
 
-</div>
+<br>
+
+### Cómo trabajo
+
+> Treinta por ciento definir el problema, setenta buscar la solución.
+
+Relevo lo que hace falta antes de escribir código, reparto responsabilidades, acompaño a quien recién empieza y me ocupo de que el proyecto llegue a producción y tenga soporte.
+
+<br>
+
+¿Tenés un proyecto o una propuesta? Escribime por [LinkedIn](https://www.linkedin.com/in/tecalediaz) o desde el [portfolio](https://tecalediaz.com/portfolio).
