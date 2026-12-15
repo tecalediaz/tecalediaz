@@ -1,29 +1,29 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Alejandro Díaz (Esequiel Alejandro Barrera). Software, soluciones con IA y equipos." width="100%">
+  <img src="assets/banner-light.svg" alt="Alejandro Díaz (Esequiel Alejandro Barrera). Full stack, IA aplicada y automatización." width="100%">
 </picture>
 
 <br>
 
-Desarrollo software web, móvil y de escritorio, diseño soluciones con IA y lidero equipos desde 2021.
+Desarrollador full stack semi senior. Hace más de tres años que creo aplicaciones web, móviles y de escritorio, integro IA donde ahorra trabajo real y lidero equipos desde 2021.
 
-- Coordino un equipo de más de 15 personas de comunicación, gestión y sistemas, y llevo adelante la reestructuración digital de un ministerio provincial.
-- Con [TecAlediaz](https://tecalediaz.com) desarrollé más de 15 proyectos para comercios y servicios profesionales desde 2023.
-- Mi sistema de gestión interna lo usan más de 50 personas todos los días.
+- Soy desarrollador full stack y coordinador de sistemas en un ministerio provincial, con un equipo de más de 15 personas a cargo de su reestructuración digital.
+- Fundé [TecAlediaz](https://tecalediaz.com), mi agencia: más de 15 proyectos entregados a clientes de distintas provincias.
+- Creé Empresta, un SaaS con más de 20 licencias pagas, y AlMinisterio, que usan más de 50 personas.
 
-Estoy disponible para proyectos y propuestas de trabajo.
+Disponible para proyectos y propuestas de trabajo, remoto o presencial.
 
 <br>
 
 ### En producción
 
 **[AlMinisterio](https://alministerio-demo.vercel.app/)**  
-Reúne en un solo lugar la agenda, los contenidos y los trámites que antes estaban dispersos en Drive, Sheets y Calendar. Se conecta con la web oficial, con formularios propios y avisos por WhatsApp y correo. [Demo y código](https://github.com/tecalediaz/alministerio-demo) con datos ficticios.  
-<sub>Next.js, Drizzle, PostgreSQL</sub>
+Centraliza la agenda, los contenidos y los trámites que antes estaban dispersos en planillas y chats. Se conecta con la web oficial del ministerio por API y webhooks, y avisa por WhatsApp y correo. [Demo y código](https://github.com/tecalediaz/alministerio-demo) con datos ficticios.  
+<sub>Next.js 15, Drizzle, PostgreSQL, JWT propio, 45 archivos de tests</sub>
 
 **[Empresta](https://empresta.com.ar)**  
-SaaS para prestamistas: créditos, cuotas, cobranzas y mora. Más de 20 licencias entregadas.  
-<sub>Next.js, Supabase, Recharts</sub>
+SaaS para prestamistas: créditos, cuotas, cobranzas y mora. Las cuotas y la mora se calculan en la base de datos con triggers y un cron diario, y los recibos salen en PDF. Los clientes pagan por Mercado Pago.  
+<sub>Next.js 16, PostgreSQL, PL/pgSQL, Mercado Pago</sub>
 
 **[Hougar](https://hougar.vercel.app/)**  
 Catálogo de alquileres con recorrido 360 y ficha de cada propiedad.  
@@ -33,7 +33,7 @@ Catálogo de alquileres con recorrido 360 y ficha de cada propiedad.
 
 ### IA aplicada
 
-Uso IA donde ahorra trabajo de verdad: carga de datos por chat, resúmenes, lectura de imágenes y autocompletado de formularios, con APIs de distintos proveedores, modelos abiertos y servidores MCP.
+Uso modelos de lenguaje sin atarme a un proveedor para redactar borradores, armar difusiones por WhatsApp y convertir texto libre en eventos del calendario. También trabajo con agentes, RAG y servidores MCP.
 
 <br>
 
@@ -53,9 +53,9 @@ El resto del código abierto está fijado más abajo, y los casos completos, en 
 
 ### Con qué trabajo
 
-TypeScript, React, Next.js y Node.js para la web. React Native, Tauri, Electron y Swift para móviles y escritorio. PostgreSQL, Supabase y Neon para los datos. Playwright, Zod y pruebas automatizadas para la calidad.
+TypeScript, React, Next.js, Node.js y NestJS para la web. PostgreSQL, Supabase, Neon y Drizzle para los datos. React Native, Electron, Tauri y SwiftUI para móviles y escritorio. Vitest, Playwright, GitHub Actions, Docker y Vercel para probar y desplegar.
 
-Tecnicatura Universitaria en Programación en la UTN, carrera finalizada.
+Técnico Universitario en Programación por la UTN.
 
 <br>
 
@@ -63,7 +63,7 @@ Tecnicatura Universitaria en Programación en la UTN, carrera finalizada.
 
 > Treinta por ciento definir el problema, setenta buscar la solución.
 
-Relevo lo que hace falta antes de escribir código, reparto responsabilidades, acompaño a quien recién empieza y me ocupo de que el proyecto llegue a producción y tenga soporte.
+Relevo requisitos antes de escribir código y trabajo con metodología ágil, code review, tests y CI/CD. Reparto responsabilidades, acompaño a quien recién empieza y doy soporte después de la entrega.
 
 <br>
 
